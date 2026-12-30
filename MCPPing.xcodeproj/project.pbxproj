@@ -1,0 +1,278 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* AlertItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* AlertItem.swift */; };
+		A10000020000000000000001 /* AlertHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000001 /* AlertHTTPServer.swift */; };
+		A10000030000000000000001 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000001 /* NetworkUtils.swift */; };
+		A10000040000000000000001 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000001 /* SoundPlayer.swift */; };
+		A10000050000000000000001 /* AlertDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000001 /* AlertDeckView.swift */; };
+		A10000060000000000000001 /* AlertPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000001 /* AlertPanelController.swift */; };
+		A10000070000000000000001 /* MenuBarIconRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000070000000000000001 /* MenuBarIconRenderer.swift */; };
+		A10000080000000000000001 /* MenuDropdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000080000000000000001 /* MenuDropdownView.swift */; };
+		A10000090000000000000001 /* MCPPingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000090000000000000001 /* MCPPingApp.swift */; };
+		A100000A0000000000000001 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A200000A0000000000000001 /* AppIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* MCPPing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MCPPing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000010000000000000001 /* AlertItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/Models/AlertItem.swift; sourceTree = "<group>"; };
+		A20000020000000000000001 /* AlertHTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/Server/AlertHTTPServer.swift; sourceTree = "<group>"; };
+		A20000030000000000000001 /* NetworkUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/Services/NetworkUtils.swift; sourceTree = "<group>"; };
+		A20000040000000000000001 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/Services/SoundPlayer.swift; sourceTree = "<group>"; };
+		A20000050000000000000001 /* AlertDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/UI/AlertDeckView.swift; sourceTree = "<group>"; };
+		A20000060000000000000001 /* AlertPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/UI/AlertPanelController.swift; sourceTree = "<group>"; };
+		A20000070000000000000001 /* MenuBarIconRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/UI/MenuBarIconRenderer.swift; sourceTree = "<group>"; };
+		A20000080000000000000001 /* MenuDropdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPing/UI/MenuDropdownView.swift; sourceTree = "<group>"; };
+		A20000090000000000000001 /* MCPPingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/MCPPingEntry/MCPPingApp.swift; sourceTree = "<group>"; };
+		A200000A0000000000000001 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Assets/AppIcon.icns; sourceTree = "<group>"; };
+		A200000B0000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Resources/Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000020000000000000001 /* Sources */,
+				A40000030000000000000001 /* Resources */,
+				A40000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000020000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000090000000000000001 /* MCPPingApp.swift */,
+				A20000010000000000000001 /* AlertItem.swift */,
+				A20000020000000000000001 /* AlertHTTPServer.swift */,
+				A20000030000000000000001 /* NetworkUtils.swift */,
+				A20000040000000000000001 /* SoundPlayer.swift */,
+				A20000050000000000000001 /* AlertDeckView.swift */,
+				A20000060000000000000001 /* AlertPanelController.swift */,
+				A20000070000000000000001 /* MenuBarIconRenderer.swift */,
+				A20000080000000000000001 /* MenuDropdownView.swift */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		A40000030000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A200000A0000000000000001 /* AppIcon.icns */,
+				A200000B0000000000000001 /* Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		A40000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* MCPPing.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* MCPPing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000020000000000000001 /* Build configuration list for PBXNativeTarget "MCPPing" */;
+			buildPhases = (
+				A60000010000000000000001 /* Sources */,
+				A30000010000000000000001 /* Frameworks */,
+				A70000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MCPPing;
+			productName = MCPPing;
+			productReference = A20000000000000000000001 /* MCPPing.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A80000010000000000000001 /* Build configuration list for PBXProject "MCPPing" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000001;
+			productRefGroup = A40000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* MCPPing */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000A0000000000000001 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* AlertItem.swift in Sources */,
+				A10000020000000000000001 /* AlertHTTPServer.swift in Sources */,
+				A10000030000000000000001 /* NetworkUtils.swift in Sources */,
+				A10000040000000000000001 /* SoundPlayer.swift in Sources */,
+				A10000050000000000000001 /* AlertDeckView.swift in Sources */,
+				A10000060000000000000001 /* AlertPanelController.swift in Sources */,
+				A10000070000000000000001 /* MenuBarIconRenderer.swift in Sources */,
+				A10000080000000000000001 /* MenuDropdownView.swift in Sources */,
+				A10000090000000000000001 /* MCPPingApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AB0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mcpping.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		AB0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mcpping.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000010000000000000001 /* Build configuration list for PBXProject "MCPPing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000010000000000000001 /* Debug */,
+				AA0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000020000000000000001 /* Build configuration list for PBXNativeTarget "MCPPing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000010000000000000001 /* Debug */,
+				AB0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000010000000000000001 /* Project object */;
+}
